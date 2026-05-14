@@ -1,0 +1,5 @@
+Cluster_KMeans,tenure,MonthlyCharges,TotalCharges,Churn_%,Contrato_Mensual_%,Internet_Fibra_%,N_Clientes
+0,30.67,21.08,665.22,7.4,34.5,0.0,1520
+1,31.83,41.99,1500.43,25.0,55.3,0.0,680
+2,15.54,73.97,1171.15,46.7,91.2,64.8,2733
+3,55.87,91.91,5156.74,14.8,23.0,63.2,2099
