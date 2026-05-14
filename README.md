@@ -198,3 +198,7 @@ Los resultados se guardarán automáticamente en:
 results/figures/
 results/metrics/
 ```
+## Integrantes
+
+- Grupo 9
+- Integrantes: WILLIAM ANTONIO ANDRADE CASANOVA, HENRY EDUARDO MEDINA CASTILLO, ANTHONY WILLIAM MADEZCO POSADA
